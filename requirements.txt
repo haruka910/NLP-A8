@@ -1,0 +1,9 @@
+streamlit
+transformers
+torch
+nltk
+jieba
+pandas
+sentencepiece
+sacremoses
+safetensors
